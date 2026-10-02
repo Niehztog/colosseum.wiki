@@ -59,8 +59,8 @@ The null controls show that join order, team colour and the counting do not inve
 
 * The Quake III side was played at **skill 4 only**. A different skill would move every number on this page; the skill-1-against-5 control shows how much.
 * Bots only, two a side. Neither botlib was tuned against the other, and nothing here says how either plays against people.
-* Builds: game library from commit `f945ff4` plus the `sv botstats` diagnostic (not yet committed at the time of writing). Botlibs: `gladiator.so` sha1 `40cf31abb519` (gladiator-bot-restored `1cdbba2`) and `q3bot.so` sha1 `35f7b168439a` (q3a_bot_backport_for_q2 `c1f5f8f`). Engine: q2pro r3735, on a Raspberry Pi 5.
-* The driver is `tools/botduel.py` (`meshes`, `run`, `report`, `control`), also not yet committed at the time of writing. The tables below are its generated report, unedited.
+* Builds: game library built locally from the source of commit `66040cf` (release v1.1.0), which includes the `sv botstats` diagnostic. Botlibs: `gladiator.so` sha1 `40cf31abb519` (gladiator-bot-restored `1cdbba2`) and `q3bot.so` sha1 `35f7b168439a` (q3a_bot_backport_for_q2 `c1f5f8f`). Engine: q2pro r3735, on a Raspberry Pi 5.
+* The driver is [`tools/botduel.py`](https://github.com/Niehztog/colosseum/blob/main/tools/botduel.py) (`meshes`, `run`, `report`, `control`); DEVELOPMENT.md says how to run it. The tables below are its generated report, unedited.
 
 ---
 
